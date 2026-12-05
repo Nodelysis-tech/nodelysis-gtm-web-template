@@ -2,6 +2,8 @@ homepage: "https://nodelysis.tech"
 documentation: "https://github.com/Nodelysis-tech/nodelysis-gtm-web-template#readme"
 versions:
   # sha = the git commit of template.tpl that Google should publish; filled in after the first commit
+  - sha: aea6c31e8c3c96423144cd410fd826a4958380a3
+    changeNotes: Tag renamed to Nodelysis Pixel.
   - sha: e61d4edc52fd47b894d1642bba8887006e9c5980
     changeNotes: Remove a stray byte-order mark at the start of the file.
   - sha: 9b7bd953f0da995a5452705df52bc8b8675ea7e4
