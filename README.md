@@ -1,4 +1,4 @@
-# Nodelysis tag template for Google Tag Manager (web)
+# Nodelysis Pixel tag template for Google Tag Manager (web)
 
 Send page views, events, identities and groups from your website to [Nodelysis](https://nodelysis.tech), the customer data platform, without writing code.
 
@@ -26,7 +26,7 @@ Every call loads the Nodelysis library first if it is not on the page yet, and c
 ## Set up in 3 minutes
 
 1. In Nodelysis, open **Connections > Sources**, pick (or add) a JavaScript website source and copy its **write key**.
-2. In GTM: **Templates > Search Gallery > Nodelysis > Add to workspace** (or **Templates > New > ⋮ > Import** and pick `template.tpl` from this repo).
+2. In GTM: **Templates > Search Gallery > Nodelysis Pixel > Add to workspace** (or **Templates > New > ⋮ > Import** and pick `template.tpl` from this repo).
 3. Make a **Constant** variable `Nodelysis write key` with the key.
 4. Add tags:
    - *Nodelysis - Page*: Call type **Page**, trigger **Initialization - All Pages**.
